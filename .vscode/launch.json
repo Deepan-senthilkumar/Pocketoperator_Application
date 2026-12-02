@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Pocket Operator (Live Gemini - ADB Reverse)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=USE_MOCK_API=false",
+        "--dart-define=API_BASE_URL=http://127.0.0.1:3000"
+      ]
+    },
+    {
+      "name": "Pocket Operator (Live Gemini - LAN Wi-Fi)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=USE_MOCK_API=false",
+        "--dart-define=API_BASE_URL=http://192.168.88.14:3000"
+      ]
+    },
+    {
+      "name": "Pocket Operator (Live Gemini - Android Emulator)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=USE_MOCK_API=false",
+        "--dart-define=API_BASE_URL=http://10.0.2.2:3000"
+      ]
+    },
+    {
+      "name": "Pocket Operator (Mock Mode)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=USE_MOCK_API=true"
+      ]
+    }
+  ]
+}
